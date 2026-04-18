@@ -1,0 +1,12 @@
+streamlit
+sentence-transformers
+pinecone-client==3.2.2
+python-dotenv
+requests
+
+#streamlit run app.py
+#uvicorn main:app --reload
+#http://127.0.0.1:8000/ask?query=what is machine learning
+#http://127.0.0.1:8000/docs (Swagger UI)
+
+
